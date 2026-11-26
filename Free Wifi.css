@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: rial, sans-serif;
+}
+body{
+    background-color: #060000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.form-container{
+    background: rgb(72, 4, 4);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow:0 0 40px rgba(87, 229, 239, 0.3) ;
+    width: 320px;
+    text-align: center;
+    border: 2px solid #00d5ff;
+    
+    
+}
+h2{
+    color : #fff;
+    margin: 10px;
+   
+}
+.input-box{
+    position: relative;
+    margin: 20px 0;
+
+}
+.input-box input{
+    width: 100%;
+    padding: 12px 15px;
+    background: none;
+    border: 1px solid #555;
+    color: #f8f1f1;
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    transition: 0.4s;
+    border-radius: 15px;
+    outline: none;
+    
+    
+}
+.input-box input:hover{
+    border-bottom: 2px solid #00d5ff;
+    
+}
+
+    
+.placeholder{
+        position: absolute;
+        top: 50%;
+        left:15px;
+        color: rgba(255,255,255,0.5);
+        font-size: 16px;
+        pointer-events: none;
+        transition: 0.4s;
+     
+}
+.submit-btn{
+    background: linear-gradient(90deg,#00ffff,#00ff80);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 15px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+.submit-btn:hover{
+    background:linear-gradient(#13de32,#94b806) ;
+    color: white;
+    transition: 0.4s;
+
+   
+    
+}
+
